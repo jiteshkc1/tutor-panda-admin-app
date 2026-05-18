@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-panda-cream font-sans text-panda-ink antialiased;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    @apply font-sans;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-3xl border border-panda-sand bg-white/90 shadow-card backdrop-blur;
+  }
+
+  .field-input {
+    @apply w-full rounded-2xl border border-panda-sand bg-white px-4 py-3 text-sm text-panda-ink outline-none transition focus:border-panda-orange focus:ring-2 focus:ring-panda-orange/20;
+  }
+
+  .primary-button {
+    @apply rounded-2xl bg-gradient-to-r from-orange-500 to-orange-600 px-4 py-3 text-sm font-semibold text-white shadow-lg shadow-orange-500/20 transition hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-70;
+  }
+
+  .secondary-button {
+    @apply rounded-2xl border border-panda-sand bg-white px-4 py-3 text-sm font-semibold text-panda-ink transition hover:-translate-y-0.5;
+  }
+
+  .nav-button {
+    @apply rounded-2xl px-4 py-3 text-left text-sm font-medium transition;
+  }
+
+  .nav-button-active {
+    @apply bg-gradient-to-r from-orange-500 to-orange-600 text-white shadow-lg shadow-orange-500/20;
+  }
+
+  .nav-button-idle {
+    @apply border border-panda-sand bg-white text-panda-ink;
+  }
+}
